@@ -1,1 +1,1 @@
-Welcome to the EducationMeet wiki!
+Welcome to the EducationMeet wiki
